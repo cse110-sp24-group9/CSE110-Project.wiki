@@ -5,4 +5,6 @@
 - Days of the week will start from Monday
   * abbreviated Mon, Tue, Wed, Thu, Fri, Sat, Sun
 
+Link to Drawio diagram:
+
 
