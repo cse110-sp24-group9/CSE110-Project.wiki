@@ -1,4 +1,4 @@
 # Event List
 
-* show each event
-* show the time schedule
+* Show each event
+* Show the time schedule
