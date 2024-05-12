@@ -8,7 +8,5 @@ Clicking the forward or backward button will change what month is currently bein
 ### Date Button
 Clicking on the date button will bring a popup prompting the user to input their own date. This will allow a user to more easily switch between years or multiple months. After inputting a date, the calendar and the rest of the page will immediately switch to that date.
 
-## Design
-For more information on the design, check out **Calendar Styling**
 
 ### WIP Edit as needed.
