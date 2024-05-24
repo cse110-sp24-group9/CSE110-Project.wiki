@@ -1,5 +1,3 @@
-# Web Componants CSS Styling
-
 ## Calendar
 
 - Circle selecting day will be red
