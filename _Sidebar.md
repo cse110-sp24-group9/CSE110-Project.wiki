@@ -2,4 +2,4 @@
 - [[Project-Setup-Guide]]
   - [[Pre Requirements | Project-Setup-Guide#pre-requirements]]
   - [[Setup Steps | Project-Setup-Guide#setup-steps]]
-- [[Web Componants CSS Styling]]
+- [[Web Components CSS Styling]]
