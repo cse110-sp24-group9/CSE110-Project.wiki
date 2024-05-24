@@ -9,7 +9,7 @@
 - Days of the week will start from Monday
   * abbreviated Mon, Tue, Wed, Thu, Fri, Sat, Sun
 
-![Calendar Styling](https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/calendar.png)
+<img width="451" alt="Calendar Styling" src="https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/calendar.png">
 
 ## Event List
 
