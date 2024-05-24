@@ -31,16 +31,13 @@
 
 The tool bar of the Journal entry selection list will look as the example above
 
-TO BE CONTINUED...
+Journal-list Documentation
 
-#Journal-list Documentation
+Info-bar Documentation
 
-#Info-bar Documentation
-
-![](https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/journal.drawio.png)
+<img width="451" alt="Screenshot 2024-05-09 at 6 07 21 PM" src="https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/journal.drawio.png">
 
 
 ## Canvas
 
-# Canvas
 ![Canvas](https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/canvas.drawio.png)
