@@ -9,7 +9,7 @@
 - Days of the week will start from Monday
   * abbreviated Mon, Tue, Wed, Thu, Fri, Sat, Sun
 
-<img width="451" alt="Calendar Styling" src="https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/calendar.drawio.png">
+<img width="800" alt="Calendar Styling" src="https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/calendar.drawio.png">
 
 ## Event List
 
@@ -35,7 +35,7 @@ Journal-list Documentation
 
 Info-bar Documentation
 
-<img width="451" alt="Screenshot 2024-05-09 at 6 07 21 PM" src="https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/journal.drawio.png">
+<img width="800" alt="journal" src="https://github.com/cse110-sp24-group9/CSE110-Project/blob/main/specs/diagrams/journal.drawio.png">
 
 
 ## Canvas
